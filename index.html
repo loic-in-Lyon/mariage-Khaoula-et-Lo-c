@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Khaoula & Loïc — 25 Juillet 2026</title>
+  <meta name="description" content="Khaoula et Loïc vous invitent à célébrer leur mariage le 25 juillet 2026 à la Mairie du 7e arrondissement de Lyon." />
+  <meta name="theme-color" content="#3D2314" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="K & L" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="icon-192.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="page" role="main">
+  <img class="bouquet" src="assets/roseLys.png" alt="bouquet de rose et de lys">
+  <img class="bouquet droite" src="assets/roseLys.png" alt="bouquet de rose et de lys">
+  <!-- Monogram -->
+  <div class="monogram" aria-hidden="true">
+    <span class="monogram-label">en famille</span>
+    <img class="logo" src="assets/logo-rmv.png" alt="logo k&l">
+    <!-- <svg class="monogram-wreath" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none">
+      
+      <g stroke="#8A9A7B" stroke-width=".9" opacity=".7">
+        <path d="M22 50 Q18 35 28 25 Q20 38 30 46"/>
+        <path d="M22 50 Q18 65 28 75 Q20 62 30 54"/>
+        <path d="M78 50 Q82 35 72 25 Q80 38 70 46"/>
+        <path d="M78 50 Q82 65 72 75 Q80 62 70 54"/>
+        <path d="M50 22 Q35 18 25 28 Q38 20 46 30"/>
+        <path d="M50 22 Q65 18 75 28 Q62 20 54 30"/>
+        <path d="M50 78 Q35 82 25 72 Q38 80 46 70"/>
+        <path d="M50 78 Q65 82 75 72 Q62 80 54 70"/>
+      </g>
+      
+      <circle cx="50" cy="50" r="22" stroke="#C9A96E" stroke-width=".8"/>
+      
+      <text x="50" y="55" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="16" font-weight="300" fill="#3D2314">K&amp;L</text>
+    </svg> -->
+    <!-- <span class="monogram-label">25 · VII · 2026</span> -->
+    <span class="monogram-label">entre amis</span>
+  </div>
+
+  <!-- Intro -->
+  <p class="intro">Vous êtes invitez au mariage de</p>
+
+  
+  <!-- Names -->
+  <div class="names" aria-label="Khaoula et Loïc">
+    <img class="geo" src="assets/geometric.png" alt="forme geometrique mandala">
+    <div class="divider"></div>
+    <span class="name-first">Khaoula</span>
+    <span class="name-and">et</span>
+    <span class="name-second">Loïc</span>
+    <div class="divider"></div>
+  </div>
+  
+  <!-- <div class="divider divider-sm"></div> -->
+
+  <!-- Date & Place -->
+  <div class="event-details">
+    <p class="event-date">Samedi 25 Juillet 2026</p>
+    <p class="event-place">
+      10h30<br/>
+      Mairie du 7<sup>e</sup> arrondissement<br/>
+      Lyon
+    </p>
+  </div>
+
+  
+</main>
+<!-- Countdown -->
+ <footer>
+  <div class="container" aria-live="polite" aria-label="Compte à rebours">
+      <div class="countdown-grid">
+        <div class="count-item">
+          <div class="count-box"><span class="count-number" id="days">--</span></div>
+          <span class="count-unit">Jours</span>
+        </div>
+        <div class="count-item">
+          <div class="count-box"><span class="count-number" id="hours">--</span></div>
+          <span class="count-unit">Heures</span>
+        </div>
+        <div class="count-item">
+          <div class="count-box"><span class="count-number" id="minutes">--</span></div>
+          <span class="count-unit">Minutes</span>
+        </div>
+        <div class="count-item">
+          <div class="count-box"><span class="count-number" id="seconds">--</span></div>
+          <span class="count-unit">Secondes</span>
+        </div>
+      </div>
+      <p class="past-message" id="pastMessage">
+        Le jour est arrivé — <br/>Vive les mariés ! 🤍
+      </p>
+      <!-- <p class="footer-hearts" aria-hidden="true">♡ &nbsp; ♡ &nbsp; ♡</p> -->
+      <!-- <p class="footer-note">avec tout notre amour</p> -->
+      <!-- <div class="divider"></div> -->
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
